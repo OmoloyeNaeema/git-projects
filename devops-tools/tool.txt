@@ -1,4 +1,6 @@
-Docker is used to build, share and run container application.
-Kubernetes
-jenkins
-AWS
+*Docker is used to build, share and run container application.
+*Kubernetes 
+*jenkins
+*AWS
+================
+*kubernetes is used for ochestration
