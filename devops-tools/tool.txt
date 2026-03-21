@@ -1,4 +1,4 @@
-Docker
+Docker is used to build, share and run container application.
 Kubernetes
 jenkins
 AWS
