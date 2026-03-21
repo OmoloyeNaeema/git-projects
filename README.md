@@ -71,5 +71,5 @@ git-devops-project/
 
 ## Author
 
-**Naimot Omoloye**  
-DevOps & Cybersecurity Enthusiast
+Naimot Omoloye  
+
